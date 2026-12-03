@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kokoro 小说朗读</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="player">
+    <header class="brand">
+      <img src="icons/48.png" width="29" height="29" alt="">
+      <span>Kokoro 小说朗读</span>
+    </header>
+
+    <section class="cover" aria-hidden="true">
+      <div class="record"><img src="icons/128.png" width="58" height="58" alt=""></div>
+      <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="track" aria-label="当前朗读">
+      <div class="track-meta">
+        <p id="source" hidden></p>
+        <p id="status" role="status" aria-live="polite">等待朗读</p>
+      </div>
+      <h1 id="title">在正文里开始</h1>
+      <p id="excerpt">在小说正文上右键，选择「Kokoro 从这里朗读」。</p>
+      <p id="notice" role="status" hidden></p>
+    </section>
+
+    <section class="controls" aria-label="播放控制">
+      <div class="timeline">
+        <label for="position" class="screen-reader">朗读进度</label>
+        <input id="position" type="range" min="0" max="1" value="0" step="0.01" disabled>
+        <div class="counts"><span id="current-position">第 0 段</span><span id="total">共 0 段</span></div>
+      </div>
+      <div class="transport">
+        <button id="previous" class="round" type="button" title="上一段" aria-label="上一段" disabled><span class="skip-icon back" aria-hidden="true"></span></button>
+        <button id="toggle" class="round primary" type="button" title="播放" aria-label="播放" disabled><span class="toggle-icon" aria-hidden="true"></span></button>
+        <button id="next" class="round" type="button" title="下一段" aria-label="下一段" disabled><span class="skip-icon" aria-hidden="true"></span></button>
+        <button id="stop" class="round stop" type="button" title="停止" aria-label="停止" disabled><span class="stop-icon" aria-hidden="true"></span></button>
+      </div>
+    </section>
+
+    <section class="preferences" aria-label="语音设置">
+      <div class="voice-note">
+        <span>朗读语音</span>
+        <strong id="voice-info">多语种男声 · 离线</strong>
+      </div>
+      <div>
+        <label class="speed" for="rate">语速 <output id="rate-value" for="rate">1.00×</output></label>
+        <input id="rate" type="range" min="0.65" max="1.6" step="0.05" value="1">
+      </div>
+    </section>
+
+    <details>
+      <summary>朗读选区或粘贴文字</summary>
+      <div class="input-panel">
+        <label for="passage" class="screen-reader">要朗读的文字</label>
+        <textarea id="passage" rows="4" spellcheck="false" placeholder="粘贴小说文字"></textarea>
+        <div class="text-actions">
+          <button id="read-text" type="button" disabled>朗读网页选区</button>
+          <button id="preview" type="button" disabled>试听</button>
+        </div>
+      </div>
+    </details>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

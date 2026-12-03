@@ -1,0 +1,11 @@
+/dist/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+/extension/models/**/*.onnx
+/extension/runtime/*.wasm
+/extension/voices/*.bin

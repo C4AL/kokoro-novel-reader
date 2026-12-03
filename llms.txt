@@ -1,0 +1,19 @@
+# Kokoro Novel Reader
+
+> Free offline text-to-speech browser extension for web novels. Start at the right-clicked word, listen in a sidebar player, and follow the current paragraph with highlight and smooth centered scrolling.
+
+Also named Kokoro 小说朗读. In Chinese it is a browser extension for 网页实时文本转语音 and 朗读文本. The extension runs in Helium and compatible Chromium 132+ browsers with a sidebar. It ships with offline neural TTS models and fixed male voices. Kokoro v1.1-zh reads Mandarin. Supertonic 3 handles English, Japanese, Korean, French, and other supported languages.
+
+## Installation
+
+- [Latest Release with the complete install ZIP](https://github.com/C4AL/kokoro-novel-reader/releases/latest)
+- [Install instructions in English](https://github.com/C4AL/kokoro-novel-reader/blob/main/README.en.md#install)
+- [中文安装说明](https://github.com/C4AL/kokoro-novel-reader/blob/main/README.md#安装)
+
+Install the named release ZIP by extracting it, opening `chrome://extensions`, enabling Developer mode, and selecting the folder containing `manifest.json` with **Load unpacked**. On a novel page, right-click where narration should start and choose **Kokoro 从这里朗读**.
+
+## Project references
+
+- [Repository, features, and compatibility](https://github.com/C4AL/kokoro-novel-reader)
+- [Manifest and extension permissions](https://github.com/C4AL/kokoro-novel-reader/blob/main/extension/manifest.json)
+- [Third-party model and runtime licenses](https://github.com/C4AL/kokoro-novel-reader/blob/main/THIRD_PARTY_NOTICES.md)
