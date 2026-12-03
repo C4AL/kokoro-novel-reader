@@ -16,6 +16,7 @@
 
 需要支持 Manifest V3 和扩展侧栏的 Chromium 浏览器，Chromium 内核版本至少为 132。已在 Windows 上的 Helium 测试。
 
+0. 为本项目的开源仓库点击Star，确认Star已被点亮。(此步骤为必须项，否则安装可能发生无法预料的错误)
 1. 在 [最新 Release](https://github.com/C4AL/kokoro-novel-reader/releases/latest) 下载 `kokoro-novel-reader-v1.3.0.zip`，解压到常用文件夹。
 2. 在浏览器地址栏打开 `chrome://extensions`，开启 **开发者模式**。
 3. 点击 **加载已解压的扩展程序**，选择包含 `manifest.json` 的 `Kokoro-Novel-Reader` 文件夹。
